@@ -1,0 +1,9 @@
+*.dcu
+*.exe
+*.identcache
+*.dproj.local
+*.ldb
+*.laccdb
+*.bak
+__history/
+.DS_Store
