@@ -14,7 +14,9 @@
 
 For my Grade 12 IT PAT, I wrote a program to estimate the carbon footprint of the electricity you use. You can record electricity from the main grid and fuel used by a generator. If you know how much you paid for electricity but can't remember how many units you bought, the program can work that out as well.
 
-[User guide](docs/application-guide.md) · [Application guide (PDF)](IT%20PAT%202023%20Application%20Documentation.pdf) · [Project documentation](docs/documentation.md) · [Project report (PDF)](IT%20PAT%202023%20Documentation.pdf)
+[Application guide](docs/application-guide.md) · [FAQs](docs/application-guide.md#frequently-asked-questions) · [Facts and tips](docs/facts-and-tips.md) · [Project report](docs/documentation.md) · [All documentation](docs/README.md)
+
+[Application guide (PDF)](IT%20PAT%202023%20Application%20Documentation.pdf) · [Project report (PDF)](IT%20PAT%202023%20Documentation.pdf)
 
 ---
 
@@ -35,7 +37,7 @@ All six accounts use `CarbonPAT!23`. Enter the username exactly as shown.
 | `DefaultUser` | Compare the two solar readings with the Eskom and generator entries. |
 | `AlexBrown`, `SamSmith` | Compare the totals for two households with different electricity usage. |
 | `SibuDeBruin`, `SibuNgubane` | Submit a first reading and watch the graph change. |
-| `DemoAdmin` | Open the **Generation Method Viewer** and click **Display All** to see the July and August 2023 entries. |
+| `DemoAdmin` | Open the [Generation Method Viewer](docs/application-guide.md#view-database) to see the July and August 2023 entries. Use **Display All** to apply all three filters together. |
 
 You can also sign up with fictional details and a test password. The program saves changes in `CarbonFootprintDB.mdb`, so make a copy first if you want to repeat the examples.
 

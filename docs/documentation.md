@@ -260,6 +260,44 @@ I added `Demo Admin` to the three names above. Enter `Demo` as your first name a
 
 ![Extract from the login help file](media/help.png)
 
+[Administrator.txt](../Administrator.txt) contains four names in this copy of the project. They are Johan Nel, Pieter Coetzee, Anez Ferreira, Demo Admin.
+
+<details>
+<summary>Country list from the sign-up form (196 entries)</summary>
+
+[Countries.txt](../Countries.txt)
+
+| Initial | Countries |
+| --- | --- |
+| A | Afghanistan, Albania, Algeria, Andorra, Angola, Antigua & Deps, Argentina, Armenia, Australia, Austria, Azerbaijan |
+| B | Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bhutan, Bolivia, Bosnia Herzegovina, Botswana, Brazil, Brunei, Bulgaria, Burkina, Burundi |
+| C | Cambodia, Cameroon, Canada, Cape Verde, Central African Rep, Chad, Chile, China, Colombia, Comoros, Congo, Congo {Democratic Rep}, Costa Rica, Croatia, Cuba, Cyprus, Czech Republic |
+| D | Denmark, Djibouti, Dominica, Dominican Republic |
+| E | East Timor, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Ethiopia |
+| F | Fiji, Finland, France |
+| G | Gabon, Gambia, Georgia, Germany, Ghana, Greece, Grenada, Guatemala, Guinea, Guinea-Bissau, Guyana |
+| H | Haiti, Honduras, Hungary |
+| I | Iceland, India, Indonesia, Iran, Iraq, Ireland {Republic}, Israel, Italy, Ivory Coast |
+| J | Jamaica, Japan, Jordan |
+| K | Kazakhstan, Kenya, Kiribati, Korea North, Korea South, Kosovo, Kuwait, Kyrgyzstan |
+| L | Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg |
+| M | Macedonia, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Mexico, Micronesia, Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, {Burma} |
+| N | Namibia, Nauru, Nepal, Netherlands, New Zealand, Nicaragua, Niger, Nigeria, Norway |
+| O | Oman |
+| P | Pakistan, Palau, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal |
+| Q | Qatar |
+| R | Romania, Russian Federation, Rwanda |
+| S | Saint Vincent & the Grenadines, Samoa, San Marino, Sao Tome & Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Sudan, Spain, Sri Lanka, St Kitts & Nevis, St Lucia, Sudan, Suriname, Swaziland, Sweden, Switzerland, Syria |
+| T | Taiwan, Tajikistan, Tanzania, Thailand, Togo, Tonga, Trinidad & Tobago, Tunisia, Turkey, Turkmenistan, Tuvalu |
+| U | Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan |
+| V | Vanuatu, Vatican City, Venezuela, Vietnam |
+| Y | Yemen |
+| Z | Zambia, Zimbabwe |
+
+</details>
+
+[Read the facts and tips](facts-and-tips.md) or [look up a Help button](README.md#help-buttons).
+
 ### Task 3C. Arrays
 
 I will read the countries into `arrCountries: array[1..250] of String` and sort them before adding them to the combo boxes.
@@ -326,6 +364,8 @@ CloseFile(FHelp);
 
 #### frmSignupLogin
 
+I used two panels on the same form, `pnlSignup` and `pnlLogin`.
+
 ![Signup form with the example name John Doe and the country set to South Africa](media/signup.png)
 
 The link below **Signup** returns to the login panel. Both panels have a **Did you know?** section.
@@ -333,6 +373,8 @@ The link below **Signup** returns to the login panel. Both panels have a **Did y
 ![Login panel with username, password and a link to register](media/login.png)
 
 #### frmNormalUser
+
+The dashboard is on `tbsWelcome`. Switch to `tbsElectricity` to add a reading.
 
 ![The Welcome tab with the user's entries and graph](media/dashboard.png)
 
@@ -346,6 +388,8 @@ The link below **Signup** returns to the login panel. Both panels have a **Did y
 
 #### frmAdmin
 
+I used `tbsGenerationMethod` to [view the entries](application-guide.md#view-database) and `tbsGeneration` to [edit the database](application-guide.md#edit-databases).
+
 The Generation Method Viewer displays the electricity entries in a grid. Each row contains the username, entry number, amount emitted, units, emission type, emission value at submission and date submitted.
 
 ![Generation Method Viewer showing the electricity entries for three users](media/generation-method-viewer.png)
@@ -357,7 +401,7 @@ For example, DefaultUser used 389 units of solar electricity in entry 5. At 0.03
 | Filter by emission type | Select a calculation, operator and value. |
 | Select a date range | Select a country. |
 | Select a username | Select a user for a summary. |
-| Display all entries or reset the filters | Reset the calculation options. |
+| Apply all three filters together or reset the controls | Reset the calculation options. |
 
 ![Edit Databases tab for editing emission types and generators and printing the sorted totals](media/edit-databases.png)
 
@@ -530,7 +574,7 @@ If the conversion fails, display the following message.
 
 - Mr Long helped me a lot with my PAT. [His Delphi playlist](https://www.youtube.com/playlist?list=PLxAS51iVMjv8Xl1FfV9GQ2dwhqttUrAT6) includes the videos I used.
 - [Delphi Basics](https://www.delphibasics.co.uk/) explains the functions and their parameters. I used it to learn how to use `MessageDlg`.
-- I used the Embarcadero article on password encryption for `Encrypt`. The article is no longer online.
+- I used Embarcadero’s article 28325 on password encryption for `Encrypt`. The article is no longer online.
 - I used [this country list](https://gist.github.com/kalinchernev/486393efcca01623b18d) for `Countries.txt`.
 
 ### Delphi plugins and external tools
