@@ -252,7 +252,7 @@ fConsumed: Integer;
 
 ![Three names in Administrator.txt from the original project](media/administrators.png)
 
-To try this with the copy on GitHub, enter `Demo` as your first name and `Admin` as your surname when you sign up.
+I added `Demo Admin` to the three names above. Enter `Demo` as your first name and `Admin` as your surname when you sign up with a new username. To skip registration, [log in as DemoAdmin](../README.md#sample-accounts).
 
 ![First three entries in Countries.txt](media/countries.png)
 

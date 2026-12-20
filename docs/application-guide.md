@@ -9,6 +9,8 @@ Johan Nel, Hoërskool Secunda | [Application documentation for normal users (PDF
 - [What is the generation method?](#what-is-the-generation-method)
 - [What is the date of submission?](#what-is-the-date-of-submission)
 
+To try the program without signing up, log in as `DefaultUser` with the password `CarbonPAT!23`. You can also [try the other sample accounts](../README.md#sample-accounts).
+
 ## Signing up
 
 Select **Click here to Sign up** on the Login form.
@@ -49,6 +51,8 @@ Enter your username and password and click **Login**. If you make a mistake, you
 The **Individual** line on the graph shows how much each entry added. The **Total** line shows your running total. Right-click and drag to move around the graph or click **Expand 📊** for a larger view. Click **Shrink 📊** to return to the dashboard.
 
 Click **Tips** to see a summary of your entries and suggestions based on your status.
+
+For example, `DefaultUser` starts with 51.98 kg of CO₂e. Submit 100 units of solar electricity at 0.039 kg per unit. The green line should show 3.90 kg for that entry and the red line should reach 55.88 kg.
 
 ### How often should I submit an entry?
 

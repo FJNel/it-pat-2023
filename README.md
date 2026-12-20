@@ -22,7 +22,20 @@ For my Grade 12 IT PAT, I wrote a program to estimate the carbon footprint of th
 
 1. Open [CarbonFootprint_p.dproj](CarbonFootprint_p.dproj) in Delphi 2010 on Windows.
 2. Build and run the project from the project folder. Keep `CarbonFootprintDB.mdb`, `Countries.txt`, `Administrator.txt`, `imgHide.jpg`, `imgShow.jpg`, [Facts](Facts/) and [Help](Help/) in place.
-3. Sign up with fictional details and a test password. The database contains generator and emissions data, with no users or consumption records. Use the first name `Demo` and surname `Admin` to try the administrator option.
+3. Log in as `DefaultUser` with the password `CarbonPAT!23`. The dashboard starts at 51.98 kg of CO₂e from four entries. Open **Tips** to compare your total with the other users.
+
+### Sample accounts
+
+All six accounts use `CarbonPAT!23`. Enter the username exactly as shown.
+
+| Username | What to try |
+| --- | --- |
+| `DefaultUser` | Compare the two solar readings with the Eskom and generator entries. |
+| `AlexBrown`, `SamSmith` | Compare the totals for two households with different electricity usage. |
+| `SibuDeBruin`, `SibuNgubane` | Submit a first reading and watch the graph change. |
+| `DemoAdmin` | Open the **Generation Method Viewer** and click **Display All** to see the July and August 2023 entries. |
+
+You can also sign up with fictional details and a test password. The program saves changes in `CarbonFootprintDB.mdb`, so make a copy first if you want to repeat the examples.
 
 The electricity tariffs in [CalculateUnits](NormalUser_u.pas) are the ones I used for the 2023 project. The estimates use those prices and the emission values saved in the Access database.
 
