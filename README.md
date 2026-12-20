@@ -20,8 +20,10 @@ For my Grade 12 IT PAT, I wrote a program to estimate the carbon footprint of th
 
 ## Running the Program
 
-1. Open [CarbonFootprint_p.dproj](CarbonFootprint_p.dproj) in Delphi 2010 on Windows.
-2. Build and run the project from the project folder. Keep `CarbonFootprintDB.mdb`, `Countries.txt`, `Administrator.txt`, `imgHide.jpg`, `imgShow.jpg`, [Facts](Facts/) and [Help](Help/) in place.
+[Download Carbon Footprint Calculator for Windows (ZIP)](https://github.com/FJNel/it-pat-2023/releases/download/v1.0.0/Carbon-Footprint-Calculator-Windows.zip)
+
+1. Extract the whole ZIP to a folder you can write to. You don't need Delphi.
+2. Open `CarbonFootprint_p.exe` from that folder. Keep `CarbonFootprintDB.mdb` and the other files alongside it.
 3. Log in as `DefaultUser` with the password `CarbonPAT!23`. The dashboard starts at 51.98 kg of CO₂e from four entries. Open **Tips** to compare your total with the other users.
 
 ### Sample accounts
@@ -62,6 +64,13 @@ The green line shows the emissions for each entry. The red line shows the runnin
 In the **Generation Method Viewer**, you can filter entries by date, generation method or username. The last two users in the screenshot have just signed up, so their first entries show zero units.
 
 ![Electricity entries for three sample users in the Generation Method Viewer](docs/media/generation-method-viewer.png)
+
+---
+
+## Building from Source
+
+1. Open [CarbonFootprint_p.dproj](CarbonFootprint_p.dproj) in Delphi 2010 on Windows.
+2. Build and run the project from the project folder. Keep `CarbonFootprintDB.mdb`, `Countries.txt`, `Administrator.txt`, `imgHide.jpg`, `imgShow.jpg`, [Facts](Facts/) and [Help](Help/) in place.
 
 ---
 

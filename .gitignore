@@ -7,3 +7,4 @@
 *.bak
 __history/
 .DS_Store
+!/CarbonFootprint_p.exe
