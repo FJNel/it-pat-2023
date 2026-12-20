@@ -44,6 +44,12 @@ The green line shows the emissions for each entry. The red line shows the runnin
 
 ![Dashboard with the list of entries, the carbon footprint in kilograms and the graph of individual and cumulative emissions](docs/media/dashboard.png)
 
+### Administrator
+
+In the **Generation Method Viewer**, you can filter entries by date, generation method or username. The last two users in the screenshot have just signed up, so their first entries show zero units.
+
+![Electricity entries for three sample users in the Generation Method Viewer](docs/media/generation-method-viewer.png)
+
 ---
 
 ## Project Files

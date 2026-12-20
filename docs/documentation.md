@@ -4,7 +4,7 @@ Johan Nel, Grade 12, Hoërskool Secunda, 2023
 
 [Planning document (PDF)](../IT%20PAT%202023%20Documentation.pdf) · [Application guide](application-guide.md)
 
-This is my planning document. Some changes I made in the final program might not appear here. The Markdown copy leaves out personal details, account records and the signature.
+This is my planning document. Some changes I made in the final program might not appear here.
 
 - [Task 0. Research](#task-0-research)
 - [Task 1. Task definition and users](#task-1-task-definition-and-users)
@@ -92,6 +92,10 @@ The database is [CarbonFootprintDB.mdb](../CarbonFootprintDB.mdb). In my origina
 | UserType | Short Text / String | 1 | |
 
 ![Field descriptions and codes for gender and user type in Access](media/users-design.png)
+
+![Three sample accounts in tblUsers, with A for the administrator and N for normal users](media/users-data.png)
+
+I changed my date of birth and the contact details in this example and hid the passwords. The program uses `UserType` to decide which form to open after login.
 
 ### tblEmission
 
@@ -246,6 +250,10 @@ fConsumed: Integer;
 | `Facts\[FactFile].txt` | Facts for the login and sign-up screens, or headings and tips for the dashboard. |
 | `Help\[HelpFile].txt` | Instructions for each Help button. I can update these files without changing the code. |
 
+![Three names in Administrator.txt from the original project](media/administrators.png)
+
+To try this with the copy on GitHub, enter `Demo` as your first name and `Admin` as your surname when you sign up.
+
 ![First three entries in Countries.txt](media/countries.png)
 
 ![Examples of facts about household electricity use](media/facts.png)
@@ -318,13 +326,7 @@ CloseFile(FHelp);
 
 #### frmSignupLogin
 
-The sign-up panel has three columns above the **Signup** button. The example on the original form contains contact details, so I've shown the layout without the sample values.
-
-| Account | Personal details | Contact and date of birth |
-| --- | --- | --- |
-| Username | First name | Contact number and date of birth |
-| Password and eye icon | Last name | Email address and gender |
-| Confirm password | Country | Confirm email address |
+![Signup form with the example name John Doe and the country set to South Africa](media/signup.png)
 
 The link below **Signup** returns to the login panel. Both panels have a **Did you know?** section.
 
@@ -345,6 +347,10 @@ The link below **Signup** returns to the login panel. Both panels have a **Did y
 #### frmAdmin
 
 The Generation Method Viewer displays the electricity entries in a grid. Each row contains the username, entry number, amount emitted, units, emission type, emission value at submission and date submitted.
+
+![Generation Method Viewer showing the electricity entries for three users](media/generation-method-viewer.png)
+
+For example, DefaultUser used 389 units of solar electricity in entry 5. At 0.039 kg of CO₂e per unit, that's 15.171 kg of CO₂e.
 
 | View Database | Calculations and Summaries |
 | --- | --- |

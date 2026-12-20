@@ -13,6 +13,8 @@ Johan Nel, Hoërskool Secunda | [Application documentation for normal users (PDF
 
 Select **Click here to Sign up** on the Login form.
 
+![Signup form with the example name John Doe](media/signup.png)
+
 1. Choose a username that nobody else has used. It must be 6 to 20 characters long, without spaces.
 2. Enter a password of medium or high strength. Use 8 to 30 characters without spaces, including at least two lowercase letters, two uppercase letters, one number and one special character. Retype it in the confirmation box. The box turns green when the passwords match.
 3. Enter your first name and surname, each 2 to 15 characters long. Leave out spaces in the first name.
